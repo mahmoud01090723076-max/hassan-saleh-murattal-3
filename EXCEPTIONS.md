@@ -84,3 +84,15 @@ Pair total duration is preserved; no audio is deleted.
 - audio moved across the pair: 22:5's last phrase sat at 022006's head, so it was moved back onto 022005's tail.
 - Durations after: 022005 80.90 s, 022006 10.40 s; pair total unchanged (within the join).
 - Verified by ASR on both new files.
+
+## 009062 / 009063 (9:62 / 9:63)
+- Defect: 9:63's opening sat at 009062's tail while 009063 started mid-ayah, so the words 'ألم يعلموا أنه من يحادد الله ورسوله' existed only inside 009062 and the two files overlapped on 'فأن له نار جهنم'.
+- Repair: 009062 cut at 16.117 s, now ends "...وَرَسُولُهُ أَحَقُّ أَنْ يُرْضُوهُ إِنْ كَانُوا مُؤْمِنِينَ" (end of 9:62). 009063 rebuilt from 009062's tail (16.117 to 25.72 s) joined to 009063 from 3.595 s, so it opens "أَلَمْ يَعْلَمُوا أَنَّهُ مَنْ يُحَادِدِ اللَّهَ وَرَسُولَهُ فَأَنَّ لَهُ نَارَ جَهَنَّمَ خَالِدًا فِيهَا...".
+- The duplicated overlap on the join (4.84 s, heard twice) was removed; no word was dropped: 009063 now transcribes 16 words against 16 in the ayah text, 009062 12 against 12.
+- Durations after: 009062 16.12 s, 009063 15.55 s (pair total was 36.50 s, now 31.67 s, the removed part being the duplicated overlap).
+
+## 003083 / 003084 (3:83 / 3:84)
+- Defect: 003083's tail ran on into the opening of 3:84 ("قل آمنا بالله وما أنزل علينا...") while 003084 started mid-ayah at "وإسحاق ويعقوب والأسباط", so 3:84's opening was cut in half across the pair and the middle overlapped.
+- Repair: 003083 cut at 11.393 s, now ends "...وَالْأَرْضِ طَوْعًا وَكَرْهًا وَإِلَيْهِ تُرْجَعُونَ" (end of 3:83). 003084 rebuilt from 003083's tail (11.393 to 26.40 s) joined to 003084 from 3.50 s, so it opens "قُلْ آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ عَلَيْنَا وَمَا أُنْزِلَ عَلَى إِبْرَاهِيمَ وَإِسْمَاعِيلَ..." and runs unbroken to the end of 3:84.
+- The duplicated overlap on the join (4.52 s) was removed; no word was dropped: 003084 now transcribes 29 words against 29 in the ayah text, 003083 14 against 14.
+- Durations after: 003083 11.39 s, 003084 28.61 s (pair total was 44.52 s, now 40.00 s, the removed part being the duplicated overlap).
