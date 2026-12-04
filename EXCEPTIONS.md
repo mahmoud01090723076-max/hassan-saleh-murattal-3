@@ -96,3 +96,13 @@ Pair total duration is preserved; no audio is deleted.
 - Repair: 003083 cut at 11.393 s, now ends "...وَالْأَرْضِ طَوْعًا وَكَرْهًا وَإِلَيْهِ تُرْجَعُونَ" (end of 3:83). 003084 rebuilt from 003083's tail (11.393 to 26.40 s) joined to 003084 from 3.50 s, so it opens "قُلْ آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ عَلَيْنَا وَمَا أُنْزِلَ عَلَى إِبْرَاهِيمَ وَإِسْمَاعِيلَ..." and runs unbroken to the end of 3:84.
 - The duplicated overlap on the join (4.52 s) was removed; no word was dropped: 003084 now transcribes 29 words against 29 in the ayah text, 003083 14 against 14.
 - Durations after: 003083 11.39 s, 003084 28.61 s (pair total was 44.52 s, now 40.00 s, the removed part being the duplicated overlap).
+
+## 018000 (basmala of Al-Kahf) and 019000 (basmala of Maryam)
+- Defect: both files began after "بسم", so the first word of the basmala was missing. 018000 was 2.86 s and 019000 2.38 s, with only the tail of the basmala audible.
+- Source: the continuous Hassan Saleh murattal master on the mp3quran CDN (reciter 299, Hafs, murattal): https://cdn.mp3quran.net/audio/hassan-saleh/r1/018.mp3 and .../019.mp3. In the master the surah 18 basmala runs 0.00-3.42 s and the surah 19 basmala 0.00-3.00 s, four words each, with the first ayah starting immediately after.
+- Repair: both files rebuilt from the master's basmala alone, nothing else taken from the master. No padding added; no isti'adha included (the master's surah 19 head has none, and the isti'adha belongs to al-Fatiha in this repo).
+- Durations after: 018000 3.42 s, 019000 3.00 s. Both transcribe as four words, "بسم الله الرحمن الرحيم".
+
+## 009096 (9:96) - checked, no repair
+- The word-count flag was model under-transcription, not truncation. In the master, 9:96 runs 1928.64-1940.44 s, which is 11.80 s, and the file is 11.86 s; all fourteen words are inside that span. The small model swallowed "ترضوا عنهم فإن" into a single 3.66 s token, which is why it counted eleven.
+- The file's last 0.94 s transcribes as nothing at all, and 009097 opens on "الأعراب أشد كفرا ونفاقا" from its first sample, so nothing of 9:97 sits at 009096's tail. Nothing was cut.
